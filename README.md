@@ -14,7 +14,9 @@ The application is a single self-contained `index.html` with no build step or ba
 Useful links: `#compare` and `#brief` open those views, `#tso` (or `#acer`) opens the transmission level, `#dso` the distribution level.
 
 ## Versions
-- `index.html` — V7.3: same content as V7.2, moved to the Ready4H2 GitHub account (new address ready4h2.github.io).
+- `index.html` — V7.5: distribution-level data checked again on 14 December 2026. Denmark: transposition act adopted by the Folketing on 3 December 2026 (now partly adopted). Germany: bill adopted by the Bundestag on 10 December 2026. Spain: Royal Decree 1062/2026 (gas bill information). Poland: project UC174 in the government work programme. Lithuania: Hydrogen Law presented to the Seimas. EUR-Lex counts updated for AT, BE, CZ, EE, ES, LV, PL, RO.
+- `archive/v7.4/index.html` — V7.4 (data checked 19 October 2026).
+- V7.3: same content as V7.2, moved to the Ready4H2 GitHub account (new address ready4h2.github.io); not archived separately.
 - `archive/v7.2/index.html` — V7.2: one set of themes with a transmission (TSO) / distribution (DSO) switch; distribution-level transposition data for all 27 Member States from official national sources (checked 19 October 2026).
 - `archive/v7.1/index.html` — V7.1 (UX/UI redesign on V7 data).
 - `archive/v7/index.html` — previous V7, kept for recovery (also recoverable from git commit `5950949`).
